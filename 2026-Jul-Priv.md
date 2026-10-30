@@ -35,7 +35,7 @@ Re-identification and reconstruction attacks, privacy heuristics (k-anonymity an
 
 ### Grading
 
-There will be three examinations: two midterms and a final, and a collection of take-home assignments. The exams will closely follow the course material, and the take-home assignments are meant to supplement and extend the lectures.
+There will be three evaluation components: two quizzes and a project. The exams will closely follow the course material.
 
 * Midterms: 50% (25% each)
 * Project presentation: 40%
