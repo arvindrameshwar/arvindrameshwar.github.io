@@ -57,6 +57,8 @@ Handwritten lecture notes will be made available at the end of every module.
 10. [DP ERM]({{ site.baseurl }}/2026-Jul-Priv/Sp-2026-l11-private-ERM.pdf) (5/10)
 11. [DP SGD]({{ site.baseurl }}/2026-Jul-Priv/Sp-2026-l12-private-SGD.pdf) (6/10), (13/10)
 12. [DP in practice: RAPPOR]({{ site.baseurl }}/2026-Jul-Priv/Sp-2026-l16-dp-practice-1.pdf) (13/10), (19/10)
+13. [DP in practice: Communication-efficient LDP]({{ site.baseurl }}/2026-Jul-Priv/Sp-2026-l17-dp-practice-2.pdf) (19/10)
+14. [DP in practice: Consistent post-processing]({{ site.baseurl }}/2026-Jul-Priv/Sp-2026-l18-dp-practice-3.pdf) (26/10)
 
 ### Selected Useful Online Courses and References
 
