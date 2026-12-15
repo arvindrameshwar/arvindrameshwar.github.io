@@ -12,11 +12,8 @@ permalink: /pubs
 
 1. Haricharan Balasundaram and V. Arvind Rameshwar, "**The asymptotics of language model alignment with memory**," submitted, Sep. 2026. [[arXiv](https://arxiv.org/abs/2610.01828)]
 
-2. Jaswanthi Mandalapu, Deepak Charan, V. Arvind Rameshwar, and Nir Weinberger, "**Trace complexities of sequence reconstruction problems in immunogenomics**," submitted, Sep. 2026. [[arXiv](https://arxiv.org/abs/2609.31501)]
+2. V. Arvind Rameshwar and V. Lalitha, "**An analysis of RPA decoding of Reed-Muller codes over the BSC**," under review at the IEEE Transactions on Information Theory, May 2025. [[arXiv](https://arxiv.org/abs/2412.08129)]
 
-3. V. Arvind Rameshwar and V. Lalitha, "**An analysis of RPA decoding of Reed-Muller codes over the BSC**," under review at the IEEE Transactions on Information Theory, May 2025. [[arXiv](https://arxiv.org/abs/2412.08129)]
-
-4. V. Arvind Rameshwar and Anshoo Tandon, "**On improving the composition privacy loss in differential privacy for fixed estimation error**," to be submitted. [[arXiv](https://arxiv.org/abs/2405.06261)]
 
 #### Published/Accepted Works
 
@@ -108,3 +105,7 @@ Stochastic $t$-Error Channel**," in the Workshop on Coding Theory and Algorithms
 ### As (Yet) Unpublished Preprints or Write-ups
 
 1. V. Arvind Rameshwar, Anshoo Tandon, Prajjwal Gupta, Aditya Vikram Singh, Novoneel Chakraborty, and Abhay Sharma, "**Mean estimation with user-level privacy for spatio-temporal IoT datasets**," 2024. [[arXiv](https://arxiv.org/abs/2401.15906)] (**may sadly remain unpublished**)
+
+2. Jaswanthi Mandalapu, Deepak Charan, V. Arvind Rameshwar, and Nir Weinberger, "**Trace complexities of sequence reconstruction problems in immunogenomics**," submitted, Sep. 2026. [[arXiv](https://arxiv.org/abs/2609.31501)]
+
+3. V. Arvind Rameshwar and Anshoo Tandon, "**On improving the composition privacy loss in differential privacy for fixed estimation error**," to be submitted. [[arXiv](https://arxiv.org/abs/2405.06261)]
