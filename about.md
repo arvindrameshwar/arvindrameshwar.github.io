@@ -37,9 +37,9 @@ permalink: /pubs
 
 ### As Conference Papers
 
-1. Itay Geva, V. Arvind Rameshwar, and Nir Weinberger, "**Asymptotic equivalence of Chernoff and Bhattacharyya packing on the probability simplex**," accepted to the 2027 IEEE Information Theory Workshop (ITW), Munich, Germany. [[arXiv](https://arxiv.org/abs/2610.30001)]
+1. Itay Geva, V. Arvind Rameshwar, and Nir Weinberger, "**Asymptotic equivalence of Chernoff and Bhattacharyya packing on the probability simplex**," accepted to the 2027 IEEE Information Theory Workshop (ITW), Munich, Germany. 
 
-2. Vivian Papadopoulou, Yonatan Yehezkeally, V. Arvind Rameshwar, and Antonia Wachter-Zeh, "**When majority-vote fails: sequence reconstruction under fixed-weight substitutions**," accepted to the 2027 IEEE Information Theory Workshop (ITW), Munich, Germany.
+2. Vivian Papadopoulou, Yonatan Yehezkeally, V. Arvind Rameshwar, and Antonia Wachter-Zeh, "**When majority-vote fails: sequence reconstruction under fixed-weight substitutions**," accepted to the 2027 IEEE Information Theory Workshop (ITW), Munich, Germany. [[arXiv](https://arxiv.org/abs/2610.30001)]
 
 3. Dorsa Fathollahi, V. Arvind Rameshwar, and V. Lalitha, "**On the error probability of RPA decoding of Reed-Muller codes over BMS channels**," 2026 IEEE International Symposium on Information Theory (ISIT), Guangzhou, China. [[arXiv](https://arxiv.org/abs/2601.09581)]
 
