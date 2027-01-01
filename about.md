@@ -10,9 +10,11 @@ permalink: /pubs
 
 #### Works Under Review
 
-1. Haricharan Balasundaram and V. Arvind Rameshwar, "**The asymptotics of language model alignment with memory**," submitted, Sep. 2026. [[arXiv](https://arxiv.org/abs/2610.01828)]
+1. Itay Geva, V. Arvind Rameshwar, and Nir Weinberger, "**Asymptotic equivalence of Chernoff and Bhattacharyya packing on the probability simplex**," under review at the IEEE Transactions on Information Theory, Jan. 2027.
 
-2. V. Arvind Rameshwar and V. Lalitha, "**An analysis of RPA decoding of Reed-Muller codes over the BSC**," under review at the IEEE Transactions on Information Theory, May 2025. [[arXiv](https://arxiv.org/abs/2412.08129)]
+2. Haricharan Balasundaram and V. Arvind Rameshwar, "**The asymptotics of language model alignment with memory**," submitted, Sep. 2026. [[arXiv](https://arxiv.org/abs/2610.01828)]
+
+3. V. Arvind Rameshwar and V. Lalitha, "**An analysis of RPA decoding of Reed-Muller codes over the BSC**," under review at the IEEE Transactions on Information Theory, May 2025. [[arXiv](https://arxiv.org/abs/2412.08129)]
 
 
 #### Published/Accepted Works
