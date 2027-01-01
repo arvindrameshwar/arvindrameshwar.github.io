@@ -1,10 +1,10 @@
 ---
 layout: page
-title: ECC-2026
-permalink: /2026-Jan-ECC
+title: ECC-2027
+permalink: /2027-Jan-ECC
 ---
 
-## EE5160: Error-Control Coding (Jan.--May 2026)
+## EE5160: Error-Control Coding (Jan.--May 2027)
 
 **Instructor**: [Arvind Rameshwar](arvindrameshwar.github.io)
 
